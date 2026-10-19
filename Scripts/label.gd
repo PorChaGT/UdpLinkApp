@@ -14,11 +14,16 @@ func _process(delta: float) -> void:
 	var dpad_up = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_DPAD_UP)
 	var dpad_down = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_DPAD_DOWN)
 	var button_square = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_X)
+	var button_triangle = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_Y)
+	var button_circle = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_B)
+	var button_cross = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_A)
+	var button_select = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_BACK)
+	var button_start = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_START)
 	var left_stick_x = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_LEFT_X)
 	var left_stick_y = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_LEFT_Y)
 	var right_stick_x = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_RIGHT_X)
 	var right_stick_y = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_RIGHT_Y)
-	if abs(left_stick_x) < 0.05:
-		left_stick_x = 0
-	text = str(left_stick_x)
-	pass
+	var button_l1     = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_LEFT_SHOULDER)
+	var button_l2     = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_TRIGGER_LEFT)
+	var button_r1     = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_RIGHT_SHOULDER)
+	var button_r2     = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_TRIGGER_RIGHT)
