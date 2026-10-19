@@ -31,6 +31,12 @@ func _process(delta: float) -> void:
 	left_stick_y = deadzone(left_stick_y)
 	right_stick_x = deadzone(right_stick_x)
 	right_stick_y = deadzone(right_stick_y)
+	text = "Dpad: " + str(dpad_left) + ", " + str(dpad_right) + ", " + str(dpad_up) + ", " + str(dpad_down) + "\n" + \
+		"Buttons: " + str(button_square) + ", " + str(button_triangle) + ", " + str(button_circle) + ", " + str(button_cross) + "\n" + \
+		"Select/Start: " + str(button_select) + ", " + str(button_start) + "\n" + \
+		"Left Stick: (" + str(left_stick_x) + ", " + str(left_stick_y) + "), Right Stick: (" + str(right_stick_x) + ", " + str(right_stick_y) + ")\n" + \
+		"L1/L2: " + str(button_l1) + ", " + str(button_l2) + ", R1/R2: " + str(button_r1) + ", " + str(button_r2)
+
 func deadzone(joystick: float, threshold: float = 0.1) -> float:
 	if abs(joystick) < threshold:
 		return 0.0
