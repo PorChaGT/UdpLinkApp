@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://w3yeo06pu5ka"]
 
 [ext_resource type="Script" uid="uid://dyrwu3cs4xkwv" path="res://Scripts/label.gd" id="1_0fbet"]
+[ext_resource type="Script" uid="uid://b36tpkapf6770" path="res://Scripts/raw_inputs_to_be_sent.gd" id="2_cgmvo"]
+[ext_resource type="Texture2D" uid="uid://bkujr8usq7qis" path="res://Logos/UDPLink_6.png" id="3_vh8u0"]
 
 [node name="Mother Node" type="Control" unique_id=2009116789]
 layout_mode = 3
@@ -17,7 +19,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.085064195, 0.15561587, 0.29661515, 1)
+color = Color(0.03580071, 0, 0.3388597, 1)
 
 [node name="Label" type="Label" parent="." unique_id=1834497493]
 layout_mode = 1
@@ -36,3 +38,30 @@ text = "Inputs here"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("1_0fbet")
+
+[node name="Label2" type="Label" parent="." unique_id=2047225949]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -23.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "These are the inputs taht will be sent to the microcontroller:
+"
+horizontal_alignment = 1
+vertical_alignment = 2
+script = ExtResource("2_cgmvo")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1461037533]
+layout_mode = 1
+offset_right = 72.0
+offset_bottom = 40.0
+scale = Vector2(4.0889087, 4.08)
+texture = ExtResource("3_vh8u0")
+expand_mode = 3
+stretch_mode = 5
