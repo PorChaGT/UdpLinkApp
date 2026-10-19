@@ -27,3 +27,11 @@ func _process(delta: float) -> void:
 	var button_l2     = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_TRIGGER_LEFT)
 	var button_r1     = Input.is_joy_button_pressed(DEVICE_ID, JOY_BUTTON_RIGHT_SHOULDER)
 	var button_r2     = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_TRIGGER_RIGHT)
+	left_stick_x = deadzone(left_stick_x)
+	left_stick_y = deadzone(left_stick_y)
+	right_stick_x = deadzone(right_stick_x)
+	right_stick_y = deadzone(right_stick_y)
+func deadzone(joystick: float, threshold: float = 0.1) -> float:
+	if abs(joystick) < threshold:
+		return 0.0
+	return joystick
