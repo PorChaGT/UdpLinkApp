@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://w3yeo06pu5ka"]
+
+[ext_resource type="Script" uid="uid://dyrwu3cs4xkwv" path="res://label.gd" id="1_0fbet"]
+
+[node name="Mother Node" type="Control" unique_id=2009116789]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Smol node" type="Control" parent="." unique_id=251599426]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="Smol node" unique_id=1481177829]
+layout_mode = 0
+offset_right = 73.0
+offset_bottom = 26.0
+color = Color(0.7213987, 0.10074162, 9.62615e-08, 1)
+
+[node name="Label" type="Label" parent="Smol node" unique_id=1834497493]
+layout_mode = 0
+offset_right = 52.0
+offset_bottom = 23.0
+text = "Labola"
+script = ExtResource("1_0fbet")
