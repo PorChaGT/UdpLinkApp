@@ -10,18 +10,29 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1481177829]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1861521102]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.08792234, 0.1287359, 0.3070308, 1)
+color = Color(0.085064195, 0.15561587, 0.29661515, 1)
 
 [node name="Label" type="Label" parent="." unique_id=1834497493]
-layout_mode = 0
-offset_right = 76.0
-offset_bottom = 23.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -44.5
+offset_top = -11.5
+offset_right = 44.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
 text = "Inputs here"
+horizontal_alignment = 1
+vertical_alignment = 1
 script = ExtResource("1_0fbet")
