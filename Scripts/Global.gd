@@ -1,9 +1,8 @@
-extends Label
+extends Node
 const DEVICE_ID = 0
-
+var send = "send this thiing"
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	text = "hola"
 	pass # Replace with function body.
 
 
@@ -61,15 +60,14 @@ func _process(delta: float) -> void:
 	button_l2 = float_to_arduino(button_l2)
 	button_r2 = float_to_arduino(button_r2)
 	# Update the label text with the gamepad state
-	text = "These are the values that will be sent to the Microcontroller:\n"
-	text += str(dpad_left) + "," + str(dpad_right) + "," + str(dpad_up) + "," + str(dpad_down) + "," + str(button_square) + "," + str(button_triangle) + "," + str(button_circle) + "," + str(button_cross) + "," + str(button_select) + "," + str(button_start) + "," + str(left_stick_x) + "," + str(left_stick_y) + "," + str(right_stick_x) + "," + str(right_stick_y) + "," + str(button_l1) + "," + str(button_l2) + "," + str(button_l3) + "," + str(button_r1) + "," + str(button_r2) + "," + str(button_r3)
+	send = str(dpad_left) + "," + str(dpad_right) + "," + str(dpad_up) + "," + str(dpad_down) + "," + str(button_square) + "," + str(button_triangle) + "," + str(button_circle) + "," + str(button_cross) + "," + str(button_select) + "," + str(button_start) + "," + str(left_stick_x) + "," + str(left_stick_y) + "," + str(right_stick_x) + "," + str(right_stick_y) + "," + str(button_l1) + "," + str(button_l2) + "," + str(button_l3) + "," + str(button_r1) + "," + str(button_r2) + "," + str(button_r3)
 
 
 func deadzone(joystick: float, threshold: float = 0.05) -> float:
 	if abs(joystick) < threshold:
 		return 0.0
 	return joystick
-func max_out(joystick: float, threshold: float = 0.97) -> float:
+func max_out(joystick: float, threshold: float = 0.95) -> float:
 	if abs(joystick) > threshold:
 		if joystick > 0:
 			return 1.0
