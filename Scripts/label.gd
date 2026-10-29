@@ -9,8 +9,5 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	var left_stick_x = Input.get_joy_axis(DEVICE_ID, JOY_AXIS_LEFT_X)
-	if abs(left_stick_x) < 0.05:
-		left_stick_x = 0
-	text = str(left_stick_x)
+	text = Global.send
 	pass
