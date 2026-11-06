@@ -21,10 +21,9 @@ func _process(delta: float) -> void:
 	pass
 	
 func send_udp_inputs(mensaje: String) -> void:
-	# Godot 4 exige convertir el String a PackedByteArray antes de enviarlo
 	var packet_data = mensaje.to_utf8_buffer()
 	
-	# Enviamos el paquete
+	# enviar el paquete
 	var error = udp.put_packet(packet_data)
 	if error != OK:
 		print("error while sending udp packet")
