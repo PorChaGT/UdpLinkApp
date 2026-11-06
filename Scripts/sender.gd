@@ -16,6 +16,8 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	send_udp_inputs(Global.send)
+	OS.delay_msec(30)
 	pass
 	
 func send_udp_inputs(mensaje: String) -> void:
@@ -27,8 +29,4 @@ func send_udp_inputs(mensaje: String) -> void:
 	if error != OK:
 		print("error while sending udp packet")
 	else:
-		timer.start
-
-
-func _on_timer_timeout() -> void:
-	pass # Replace with function body.
+		print("Packet Sent!")
